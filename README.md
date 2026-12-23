@@ -1,8 +1,8 @@
-# Amanda Leal
+# Amanda Candido Franco Leal
 
 ## Desenvolvedora Fullstack Júnior | Python, JavaScript, React e SQL
 
-Campina Grande/PB, Brasil
+Campina Grande/PB, Brasil · amandalealcontato@gmail.com · (83) 98834-1999
 
 [LinkedIn](https://www.linkedin.com/in/amanda-leal-18788a209/) · [GitHub](https://github.com/amandacfleal) · [Portfólio](https://amandacfleal.github.io/autostima-ecommerce/)
 
