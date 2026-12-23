@@ -1,119 +1,88 @@
-<h1 align="center">💜 Olá, seja muito bem-vindo(a) ao meu perfil!</h1>
+# Amanda Leal
 
-###
+## Desenvolvedora Fullstack Júnior | Python, JavaScript, React e SQL
 
-<p align="left">Eu sou Amanda, estudante de Análise e Desenvolvimento de Sistemas e desenvolvedora em formação, apaixonada por tecnologia, pessoas e pela criação de soluções digitais com propósito.<br><br>Atualmente estou focando meus estudos em desenvolvimento fullstack, com ênfase em frontend e também explorando testes de software, área que venho aplicando na prática por meio do meu projeto de extensão na empresa Signa.<br><br>🎯 Busco minha primeira oportunidade como desenvolvedora júnior, especialmente nas áreas de desenvolvimento web (frontend ou fullstack) e automação/testes, com grande interesse em ambientes colaborativos e que valorizem o aprendizado contínuo. Atualmente estou focando meus estudos em desenvolvimento fullstack, com ênfase em frontend, e também explorando a área de qualidade de software (testes) por meio do meu projeto de extensão.</p>
+Campina Grande/PB, Brasil
 
-###
+[LinkedIn](https://www.linkedin.com/in/amanda-leal-18788a209/) · [GitHub](https://github.com/amandacfleal) · [Portfólio](https://amandacfleal.github.io/autostima-ecommerce/)
 
-<h2 align="left">Sobre mim:</h2>
+## Sobre mim
 
-###
+Formada em Análise e Desenvolvimento de Sistemas, com base em Python, JavaScript, React.js, HTML5, SQL e bancos de dados, além de Git e GitHub. Tenho certificações em desenvolvimento Full Stack, Back-End, Front-End, programação orientada a objetos, testes e DevOps.
 
-<p align="left">🎓 Cursando Análise e Desenvolvimento de Sistemas – 4º período – Descomplica Faculdade Digital<br><br>📌 Projeto de Extensão em andamento na empresa Signa, com foco em automação e processos da área de testes<br><br>🧠 Certificações: Fullstack Developer | Frontend Developer | Backend Developer | OOP Developer<br><br>💡 Aprendizado constante em tecnologias como React.js, TypeScript, Python, API REST, Cypress e Git<br><br>✨ Interesse em atuar com desenvolvimento web, QA/testes, automação, dados ou suporte técnico<br><br>🌍 Acredito que tecnologia é um meio de empoderamento social e profissional, e estou pronta para contribuir com propósito e comprometimento</p>
+Atualmente atuo como Suporte Técnico N2 em Redes e Infraestrutura, com monitoramento e manutenção de redes usando Grafana e Zabbix e equipamentos como OLTs, switches e roteadores. Essa experiência em sistemas em operação complementa minha formação em desenvolvimento.
 
-###
+Busco oportunidade remota no Brasil ou presencial/híbrida em Campina Grande/PB, como Desenvolvedora Fullstack Júnior ou em Suporte Técnico, NOC e Infraestrutura.
 
-<h4 align="left">Sou comunicativa, dedicada, gosto de trabalhar em equipe e estou sempre em busca de crescimento profissional. Levo a sério a responsabilidade de aprender com profundidade e transformar conhecimento em prática real. Estou aberta a mentorias, feedbacks e pronta para somar em projetos reais!</h4>
+## Habilidades
 
-###
+### Desenvolvimento
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amandacfleal/amandacfleal/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amandacfleal/amandacfleal/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/amandacfleal/amandacfleal/output/pacman-contribution-graph.svg">
-</picture>
+- Python
+- JavaScript
+- React.js
+- HTML5
+- SQL e bancos de dados
+- Programação orientada a objetos
+- Git e GitHub
 
-###
+### Suporte, redes e infraestrutura
 
-<h2 align="left">Linguagens</h2>
+- Suporte técnico N2
+- Monitoramento de redes
+- Grafana
+- Zabbix
+- Redes de computadores
+- Infraestrutura de TI
+- OLTs, switches e roteadores
+- Diagnóstico e resolução de problemas técnicos
 
-###
+### Atendimento e comunicação
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-</div>
+- Atendimento ao cliente
+- Comunicação clara
+- Organização
 
-###
+## Projeto em destaque
 
-<h2 align="left">Frameworks/Bibliotecas (em aprendizado)</h2>
+### Portfólio Front-End Responsivo
 
-###
+Projeto front-end responsivo desenvolvido com JavaScript e Tailwind CSS.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-</div>
+- Demonstração: https://amandacfleal.github.io/autostima-ecommerce/
+- Código: https://github.com/amandacfleal/autostima-ecommerce
 
-###
+## Experiência
 
-<h2 align="left">Ferramentas e Softwares</h2>
+### Suporte Técnico N2 em Redes e Infraestrutura — Proxxima Telecom
 
-###
+fev/2026 – atual · Campina Grande/PB, híbrido
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" height="40" alt="trello logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="40" alt="oracle logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="40" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" alt="dart logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter logo"  />
-</div>
+- Monitoramento e manutenção de redes com Grafana e Zabbix.
+- Atuação com equipamentos de rede como OLTs, switches e roteadores.
+- Diagnóstico e resolução de problemas técnicos em sistemas e redes em operação.
 
-###
+### Atendente de telemarketing — AeC
 
-<p align="left"></p>
+set/2022 – jan/2025 · Remoto
 
-###
+- Atendimento ao cliente em operação remota.
+- Comunicação clara, organização e tratativa com o público.
 
-<br clear="both">
+## Formação
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=amandacfleal&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=pt-br&hide_border=false&order=1" height="150" alt="stats graph" /> <br>
-  <img src="https://github-profile-trophy.vercel.app?username=amandacfleal&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
-</div>
+### Tecnólogo em Análise e Desenvolvimento de Sistemas
 
-###
+Descomplica Faculdade Digital · jan/2024 – jun/2026
 
-<h2 align="left">Vamos nos Conectar?</h2>
+## Certificações e formação complementar
 
-###
-
-<div align="left">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-</div>
-
-###
+- Full Stack Developer — Descomplica Faculdade Digital, abr/2025
+- BackEnd Developer — Descomplica Faculdade Digital, mai/2024
+- Basic FrontEnd — Descomplica Faculdade Digital, fev/2024
+- Object-Oriented Developer — Descomplica Faculdade Digital, ago/2024
+- Programmer — Descomplica Faculdade Digital, nov/2024
+- Devops Strategist — Descomplica Faculdade Digital, set/2025
+- Advanced Tester — Descomplica Faculdade Digital, mai/2026
+- Smart Manager — Descomplica Faculdade Digital, ago/2024
+- Bootcamp DIO em parceria com o Bradesco — GenAI, Dados & Cyber
